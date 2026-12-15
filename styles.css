@@ -52,6 +52,10 @@ h2 { margin: 0; font: 700 22px 'Space Grotesk', sans-serif; }
 .thumb img { width: 100%; height: 100%; object-fit: cover; display: block; image-rendering: auto; transition: transform .35s ease; }
 .card:hover .thumb img { transform: scale(1.03); }
 .kind { position: absolute; right: 12px; top: 12px; padding: 4px 10px; border-radius: 999px; background: rgb(255 255 255 / 92%); color: #1d1a15; font-size: 12px; font-weight: 600; }
+.status { position: absolute; left: 12px; top: 12px; display: inline-flex; align-items: center; gap: 6px; padding: 4px 10px; border-radius: 999px; background: rgb(20 17 13 / 78%); color: #fff; font-size: 12px; font-weight: 600; backdrop-filter: blur(4px); }
+.status::before { content: ''; width: 7px; height: 7px; border-radius: 50%; background: #9ca3af; }
+.status.live::before { background: #34d399; box-shadow: 0 0 0 3px rgb(52 211 153 / 25%); }
+.status.download::before { background: #60a5fa; }
 .body { flex: 1; display: flex; flex-direction: column; padding: 18px 20px 20px; }
 h3 { margin: 0; font: 700 24px/1.1 'Space Grotesk', sans-serif; }
 h3 a { text-decoration: none; }
