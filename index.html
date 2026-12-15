@@ -1,41 +1,53 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="es">
-
 <head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="style.css">
-    <link rel="shortcut icon" href="./images/pokeball.png" type="image/x-icon">
-    <title>Pokédex</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Alberto Sánchez · Apps</title>
+  <meta name="description" content="Panel con las apps y juegos web que ha publicado Alberto Sánchez.">
+  <meta name="theme-color" content="#16130f" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#f6f1e8" media="(prefers-color-scheme: light)">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
 </head>
-
 <body>
-
-    <h1>Pokédex</h1>
-    <small>&copy;alperonoberto 2022</small>
-
-
-    <div class="search">
-        <form action="" onsubmit="searchPokemon(event)">
-            <input type="text" name="pokemon" id="input" placeholder="Busque un Pokemon...">
-            <button id="buscar"><img src="./images/lupa-redondeada.png" alt=""></button>
-        </form>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="mark" href="./" aria-label="Inicio">A</a>
+      <nav class="top-links" aria-label="Enlaces">
+        <a href="https://github.com/alperonoberto">GitHub</a>
+        <a href="https://alperonoberto.dev">Portfolio</a>
+      </nav>
     </div>
+  </header>
 
-    
-    <div class="nextprev">
-        <button id="prev"><img src="./images/flecha-izquierda.png" alt=""></button>
-        <button id="next"><img src="./images/flecha-derecha.png" alt=""></button>
-    </div>
+  <main class="wrap">
+    <section class="intro">
+      <p class="kicker">alperonoberto.github.io</p>
+      <h1>Apps de Alberto Sánchez</h1>
+      <p class="lead">Juegos y aplicaciones web que voy construyendo y publicando. Todo funciona en el navegador, también en el móvil.</p>
+      <dl class="stats" id="stats"></dl>
+    </section>
 
-    <div id="container">
+    <section aria-labelledby="apps-title">
+      <div class="bar">
+        <h2 id="apps-title">Proyectos</h2>
+        <div class="filters" id="filters" role="group" aria-label="Filtrar por categoría"></div>
+      </div>
+      <ul class="grid" id="apps"></ul>
+      <noscript><p class="empty">Activa JavaScript para ver la lista de proyectos.</p></noscript>
+    </section>
+  </main>
 
-    </div>
+  <footer class="wrap foot">
+    <p>Hecho por <a href="https://github.com/alperonoberto">@alperonoberto</a>. Cada app tiene su propio repositorio en GitHub.</p>
+    <p><a href="pokedex-2022/">Mi primera Pokédex (2022)</a></p>
+  </footer>
 
-
-
-    <script src="app.js"></script>
+  <script src="apps.js"></script>
+  <script src="main.js"></script>
 </body>
-
 </html>
