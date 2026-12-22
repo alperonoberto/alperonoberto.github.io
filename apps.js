@@ -16,6 +16,17 @@
 // si no tiene ninguno de los dos, «Ver código».
 window.APPS = [
   {
+    name: 'Bote',
+    tagline: 'Ping pong de feria',
+    description: 'Cada golpe engorda el bote y quien gana el punto se lo lleva. Farolillos con bonificaciones, efectos y golpes especiales, contra bots o en salas en línea.',
+    url: 'https://alperonoberto.github.io/bote-ping-pong/',
+    repo: 'https://github.com/alperonoberto/bote-ping-pong',
+    image: 'assets/bote.png',
+    kind: 'Juego',
+    tags: ['JavaScript', 'Three.js', 'WebRTC'],
+    updated: '2026-12'
+  },
+  {
     name: 'Ráfaga',
     tagline: 'Tiros a toda velocidad',
     description: 'FPS rápido con seis armas y tres escenarios, contra bots o en línea con hasta 10 jugadores. Se juega en ordenador, con teclado y ratón.',
