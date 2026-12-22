@@ -15,6 +15,17 @@
 // Si tiene url, el botón principal es «Abrir»; si solo tiene download, «Descargar»;
 // si no tiene ninguno de los dos, «Ver código».
 window.APPS = [
+    {
+    name: 'Mareta',
+    tagline: 'Un pueblo sobre el mar',
+    description: 'Juego tranquilo de construir ciudades: toca el agua para levantar casas, gana monedas, cuida de tus vecinos y convierte una cala en la Perla de la costa.',
+    url: 'https://alperonoberto.github.io/mareta/',
+    repo: 'https://github.com/alperonoberto/mareta',
+    image: 'assets/mareta.jpg',
+    kind: 'Juego',
+    tags: ['JavaScript', 'Three.js', 'Firebase'],
+    updated: '2026-12'
+  },
   {
     name: 'Bote',
     tagline: 'Ping pong de feria',
