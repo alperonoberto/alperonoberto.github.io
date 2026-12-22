@@ -16,6 +16,17 @@
 // si no tiene ninguno de los dos, «Ver código».
 window.APPS = [
   {
+    name: 'Ráfaga',
+    tagline: 'Tiros a toda velocidad',
+    description: 'FPS rápido con seis armas y tres escenarios, contra bots o en línea con hasta 10 jugadores. Se juega en ordenador, con teclado y ratón.',
+    url: 'https://alperonoberto.github.io/rafaga-fps/',
+    repo: 'https://github.com/alperonoberto/rafaga-fps',
+    image: 'assets/rafaga.png',
+    kind: 'Juego',
+    tags: ['JavaScript', 'Three.js', 'WebRTC'],
+    updated: '2026-12'
+  },
+  {
     name: 'Umbra',
     tagline: 'La última vigilia',
     description: 'RPG roguelite de mazmorras por turnos en pixel art isométrico, con jefes, música 8 bits, controles táctiles y guardado en la nube.',
